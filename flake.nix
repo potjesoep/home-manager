@@ -31,6 +31,7 @@
           ./modules/git.nix
           ./modules/shell.nix
           ./modules/termutils.nix
+          ./modules/xdg.nix
           nix-index-database.homeModules.nix-index
         ];
 

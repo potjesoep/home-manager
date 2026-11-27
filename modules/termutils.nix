@@ -1,3 +1,5 @@
+{ pkgs, ... }:
+
 {
   # terminal utils
   programs.bat.enable = true;
@@ -13,4 +15,6 @@
   # enable nix-index for nix-locate files from nixpkgs
   programs.nix-index.enable = true;
   programs.nix-index-database.comma.enable = true;
+
+  nix.package = pkgs.lixPackageSets.lix_2_96.lix;
 }
